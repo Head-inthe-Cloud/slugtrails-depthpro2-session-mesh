@@ -1,7 +1,7 @@
 slugtrails-depthpro2-session-mesh
 Copyright (c) 2026 Head-inthe-Cloud / EVA contributors
 
-This repository contains integration glue only. It does NOT redistribute:
+This repository provides integration scripts and documentation. It does NOT redistribute:
 
 - Apple Depth Pro 2 inference code or model weights
 - Meta SAM 3 code or model weights

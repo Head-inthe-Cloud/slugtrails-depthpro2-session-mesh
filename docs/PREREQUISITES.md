@@ -21,4 +21,4 @@
 
 ## Legal
 
-This repository is **MIT** for glue code only. Running the default pipeline still binds you to upstream terms for weights and SlugTrails data. Depth Pro 2 **H+ weights are research/non-commercial** per Apple. SAM 3 uses the custom SAM License (not OSI open source). See `THIRD_PARTY.md`.
+This repository is **MIT** for its scripts and documentation. Running the default pipeline still binds you to upstream terms for weights and SlugTrails data. Depth Pro 2 **H+ weights are research/non-commercial** per Apple. SAM 3 uses the custom SAM License (not OSI open source). See `THIRD_PARTY.md`.

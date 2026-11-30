@@ -1,8 +1,8 @@
-# SlugTrails → Depth Pro 2 → indoor mesh
+# Tutorial: indoor RGB + poses → mesh (Depth Pro 2)
 
-Turn **SlugTrails** wearable-camera recordings into a single **3D triangle mesh** of an indoor scene. This repository is glue code only: it wires together [Depth Pro 2](https://arxiv.org/abs/2611.26603) for metric depth, [SAM 3](https://github.com/facebookresearch/sam3) to mask people, and Open3D TSDF fusion to combine many views into one mesh.
+This repository is a **simple, step-by-step tutorial** for turning **indoor RGB video with camera poses** into a **3D mesh**, using **[Depth Pro 2](https://arxiv.org/abs/2611.26603)** for metric depth. We walk through the full path on the **[SlugTrails](https://huggingface.co/datasets/slugtrails-1.0)** dataset—a worked example of egocentric indoor video where poses are already available. Along the way we use [SAM 3](https://github.com/facebookresearch/sam3) to keep people out of the geometry and Open3D to fuse many views into one mesh.
 
-You bring your own SlugTrails data, model weights, and compute. Nothing proprietary is bundled here.
+You download SlugTrails scenes, model weights, and run the steps on your machine. This repo does not ship recordings, weights, or finished meshes.
 
 ## Quick start
 

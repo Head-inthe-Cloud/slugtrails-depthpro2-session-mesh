@@ -1,6 +1,8 @@
 # Session mesh pipeline
 
-End-to-end recipe for one SlugTrails recording:
+This page matches the tutorial in the README: one **SlugTrails** indoor recording (RGB frames plus poses) from clip preparation through depth, person masking, fusion, and the final **mesh**.
+
+Steps for one scene:
 
 1. **clips.json** — Define walk segments (about 10 frames per second) and panorama segments (about 2 frames per second) using `build_clips_from_pano_csv.py`.
 2. **keyframes_fps10/** — Export RGB, sparse depth, intrinsics, and world pose per frame with `export_clip_keyframes.py`.
