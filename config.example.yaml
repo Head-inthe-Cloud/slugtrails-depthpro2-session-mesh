@@ -1,0 +1,27 @@
+# Copy to config.yaml and set paths before running ./scripts/run_scene.sh
+
+scene_id: BE_1_0
+
+# Hugging Face SlugTrails package root (contains recordings/<id>/)
+slugtrails_data_root: ~/data/slugtrails-1.0
+
+# Per-scene working tree (keyframes, depths, meshes)
+workspace_root: ./workspace
+
+# Apple ml-depth-pro-2 clone (uv sync); weights downloaded per LICENSE_MODEL
+depth_pro2_root: ~/third_party/ml-depth-pro-2
+depth_pro2_model: depthpro2-h  # use depthpro2-s on laptops
+
+# Meta SAM 3 clone (pip install -e .); HF checkpoint per SAM License
+sam3_root: ~/third_party/sam3
+
+# Aria fisheye valid disk (bundled default below)
+valid_mask: ./assets/valid_mask.png
+
+# Device→RGB camera extrinsic (bundled generic Aria RGB calibration)
+t_device_camera: ./assets/aria_rgb_T_device_camera.npy
+
+# Conda env interpreters (defaults: one env for all steps)
+python_recon: python
+python_dp2: ~/third_party/ml-depth-pro-2/.venv/bin/python
+python_sam3: python

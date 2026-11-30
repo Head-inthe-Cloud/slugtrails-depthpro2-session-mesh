@@ -1,0 +1,19 @@
+{
+  "recording_id": "BE_1_0",
+  "clips": [
+    {
+      "clip_id": "walk_lead_in",
+      "kind": "lead_in",
+      "start_s": 0.0,
+      "end_s": 10.0,
+      "sample_policy": "fps10"
+    },
+    {
+      "clip_id": "pano_00",
+      "kind": "panorama",
+      "start_s": 12.0,
+      "end_s": 14.0,
+      "sample_policy": "fps2"
+    }
+  ]
+}

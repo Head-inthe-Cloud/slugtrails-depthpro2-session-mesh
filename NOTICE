@@ -1,0 +1,11 @@
+slugtrails-depthpro2-session-mesh
+Copyright (c) 2026 Head-inthe-Cloud / EVA contributors
+
+This repository contains integration glue only. It does NOT redistribute:
+
+- Apple Depth Pro 2 inference code or model weights
+- Meta SAM 3 code or model weights
+- SlugTrails recordings, meshes, or derived depth tensors
+
+Third-party components are listed in THIRD_PARTY.md. Users must download
+data and checkpoints under each upstream license.
