@@ -34,8 +34,6 @@ from fuse_pow3r_tsdf import (  # noqa: E402
     frames_for_clip,
     integrate,
 )
-from score_floor_coverage import floor_coverage  # noqa: E402
-from score_mesh_floor_plane import score_mesh  # noqa: E402
 
 DEPTH_ROOT = Path.home() / "EVA/recon/fps10_pow3r_conf"
 KEY_ROOT = Path.home() / "EVA/clip_recon/keyframes_fps10"
@@ -179,8 +177,20 @@ def fuse_clip(
     out_dir.mkdir(parents=True, exist_ok=True)
     o3d.io.write_triangle_mesh(str(ply), mesh)
 
-    cov = floor_coverage(ply, clip)
-    sc = score_mesh(ply, clip)
+    try:
+        from score_floor_coverage import floor_coverage  # noqa: E402
+        from score_mesh_floor_plane import score_mesh  # noqa: E402
+    except ModuleNotFoundError:
+        cov = {"coverage": None, "note": "score_floor_coverage not installed"}
+        sc = {
+            "median_abs_dist_m": None,
+            "p95_abs_dist_m": None,
+            "tilt_deg": None,
+            "valid": False,
+        }
+    else:
+        cov = floor_coverage(ply, clip)
+        sc = score_mesh(ply, clip)
     meta = {
         "method": "mv_consensus",
         "clip": clip,
