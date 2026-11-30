@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Source after setting CONFIG path. Exports env vars for pipeline scripts.
 set -euo pipefail
-CONFIG="${CONFIG:-$(dirname "$0")/../config.yaml}"
+_LIB_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+_REPO_ROOT="$(cd "$_LIB_DIR/.." && pwd)"
+CONFIG="${CONFIG:-$_REPO_ROOT/config.yaml}"
 if [[ ! -f "$CONFIG" ]]; then
   echo "Copy config.example.yaml → config.yaml and edit paths." >&2
   exit 1
@@ -41,4 +43,5 @@ for k, v in env.items():
         print(f'export {k}="{v}"')
 PY
 )"
-export PYTHONPATH="${REPO_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}/reconstruction:${REPO_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}/prep:${PYTHONPATH:-}"
+export REPO_ROOT="${REPO_ROOT:-$_REPO_ROOT}"
+export PYTHONPATH="${REPO_ROOT}/reconstruction:${REPO_ROOT}/prep:${PYTHONPATH:-}"
