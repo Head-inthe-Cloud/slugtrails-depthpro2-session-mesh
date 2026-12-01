@@ -4,6 +4,14 @@ This repository is a **simple, step-by-step tutorial** for turning **indoor RGB 
 
 You download SlugTrails scenes, model weights, and run the steps on your machine. This repo does not ship recordings, weights, or finished meshes.
 
+## Demo
+
+Depth Pro 2 reconstruction on SlugTrails (`BE_1_0`) — floor-plan emerge → bird-in → egocentric walkthrough. You only need a **video** and **good camera poses** (no LiDAR).
+
+[![Depth Pro 2 on SlugTrails — trilogy demo](https://img.youtube.com/vi/9Hp2bn3SaL0/maxresdefault.jpg)](https://www.youtube.com/watch?v=9Hp2bn3SaL0)
+
+**Watch:** [youtube.com/watch?v=9Hp2bn3SaL0](https://www.youtube.com/watch?v=9Hp2bn3SaL0)
+
 ## Quick start
 
 **1. Clone this repo**
